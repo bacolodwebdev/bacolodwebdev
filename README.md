@@ -17,9 +17,9 @@
 ### 🧑‍💻 About me
 
 - 🏢 Founder & Lead Developer at **BITS** — a DTI & BIR-registered software studio in Metro Manila building custom websites, apps, and automation for clients in the PH and abroad
-- 🚀 **5+ years** building production software — **six products shipped solo** across web, iOS, and Android
+- 🚀 **5+ years** building production software — **6+ products shipped solo** across web, iOS, and Android
 - 🤖 I ship **AI/LLM features to production** (Anthropic API) and build with AI-assisted workflows daily
-- 🎓 Licensed Professional Teacher (LPT) · currently taking my **Master's in Information Technology**
+- 🎓 **Master of Information Technology** graduate (Outstanding Capstone Project) · Licensed Professional Teacher (LPT)
 - 📍 Manila, Philippines
 
 ### 🛠 Tech I work with
@@ -44,9 +44,9 @@
 | **[bits.com.ph](https://bits.com.ph)** | My studio's platform — secure inquiry pipeline, AI assistant with guardrails, quotation configurator | Web (Next.js 14 · TS) |
 | **[alloff.ph](https://alloff.ph)** | Fully custom e-commerce for a retail brand — inventory, orders & reporting automation | Web (Python) |
 | **[Botika Near Me](https://botikanearme.com)** | Nationwide pharmacy finder — 7,888+ pharmacies, 8,500+ listed prices | Web |
-| **[Kapilya Near Me](https://kapilyanearme.com)** | Location-based chapel finder with AI assistant & offline support | iOS · Android · Web |
-| **Sparkle** | AI-powered resume builder | Android |
-| **Kaya: Budget & Ipon Tracker** | Personal finance tracker | iOS |
+| **[Kapilya Near Me](https://kapilyanearme.com)** | Worship locale finder for Iglesia Ni Cristo members — schedules, smart locale assistant & offline support · 1,000+ downloads | iOS · Android · Web |
+| **[Sparkle](https://play.google.com/store/apps/details?id=com.bacolod.sparkle)** | AI-powered resume builder | Android |
+| **[Kaya: Budget & Ipon Tracker](https://apps.apple.com/ph/app/kaya-budget-ipon-tracker/id6787639857)** | Personal finance tracker | iOS |
 
 > 🔒 Most of my 40+ repositories are **private client work** (studio projects under NDA) — happy to walk through code and architecture on a call.
 
@@ -54,8 +54,9 @@
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=bacolodwebdev&show_icons=true&count_private=true&hide_border=true&bg_color=0F1115&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9)
-![Streak](https://streak-stats.demolab.com?user=bacolodwebdev&hide_border=true&background=0F1115&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=C9D1D9&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=6E7178)
+[![Joselito's contribution chart](https://ghchart.rshah.org/00b765/bacolodwebdev)](https://github.com/bacolodwebdev?tab=overview)
+
+**1,400+ contributions in the last year** — mostly on private client work 🔒
 
 </div>
 
@@ -64,6 +65,7 @@
 <div align="center">
 
 **Got a project in mind?** Message me — free quote, zero commitment. 💬
+
 🌐 [bits.com.ph](https://bits.com.ph) · 📧 [joselitobacolod@bits.com.ph](mailto:joselitobacolod@bits.com.ph)
 
 </div>
