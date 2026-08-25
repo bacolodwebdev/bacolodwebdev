@@ -1,16 +1,69 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**bacolodwebdev/bacolodwebdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Joselito Bacolod 👋
 
-Here are some ideas to get you started:
+**Full-Stack Developer · Founder of [Bacolod Information Technology Solutions](https://bits.com.ph)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Let the bits do the work.*
+
+[![Website](https://img.shields.io/badge/bits.com.ph-visit-00B765?style=flat-square&logo=googlechrome&logoColor=white)](https://bits.com.ph)
+[![Email](https://img.shields.io/badge/email-joselitobacolod%40bits.com.ph-00B765?style=flat-square&logo=gmail&logoColor=white)](mailto:joselitobacolod@bits.com.ph)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-00B765?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/joselito-bacolod-09882037a)
+
+</div>
+
+---
+
+### 🧑‍💻 About me
+
+- 🏢 Founder & Lead Developer at **BITS** — a DTI & BIR-registered software studio in Metro Manila building custom websites, apps, and automation for clients in the PH and abroad
+- 🚀 **5+ years** building production software — **six products shipped solo** across web, iOS, and Android
+- 🤖 I ship **AI/LLM features to production** (Anthropic API) and build with AI-assisted workflows daily
+- 🎓 Licensed Professional Teacher (LPT) · currently taking my **Master's in Information Technology**
+- 📍 Manila, Philippines
+
+### 🛠 Tech I work with
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### 🌐 Live products I built & run
+
+| Product | What it is | Platform |
+|---|---|---|
+| **[bits.com.ph](https://bits.com.ph)** | My studio's platform — secure inquiry pipeline, AI assistant with guardrails, quotation configurator | Web (Next.js 14 · TS) |
+| **[alloff.ph](https://alloff.ph)** | Fully custom e-commerce for a retail brand — inventory, orders & reporting automation | Web (Python) |
+| **[Botika Near Me](https://botikanearme.com)** | Nationwide pharmacy finder — 7,888+ pharmacies, 8,500+ listed prices | Web |
+| **[Kapilya Near Me](https://kapilyanearme.com)** | Location-based chapel finder with AI assistant & offline support | iOS · Android · Web |
+| **Sparkle** | AI-powered resume builder | Android |
+| **Kaya: Budget & Ipon Tracker** | Personal finance tracker | iOS |
+
+> 🔒 Most of my 40+ repositories are **private client work** (studio projects under NDA) — happy to walk through code and architecture on a call.
+
+### 📊 GitHub activity
+
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=bacolodwebdev&show_icons=true&count_private=true&hide_border=true&bg_color=0F1115&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9)
+![Streak](https://streak-stats.demolab.com?user=bacolodwebdev&hide_border=true&background=0F1115&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=C9D1D9&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=6E7178)
+
+</div>
+
+---
+
+<div align="center">
+
+**Got a project in mind?** Message me — free quote, zero commitment. 💬
+🌐 [bits.com.ph](https://bits.com.ph) · 📧 [joselitobacolod@bits.com.ph](mailto:joselitobacolod@bits.com.ph)
+
+</div>
