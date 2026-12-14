@@ -17,7 +17,7 @@
 ### 🧑‍💻 About me
 
 - 🏢 Founder & Lead Developer at **BITS** — a DTI & BIR-registered software studio in Metro Manila building custom websites, apps, and automation for clients in the PH and abroad
-- 🚀 **5+ years** building production software — **7+ products shipped solo** across web, iOS, and Android
+- 🚀 **5+ years** building production software — **8+ products shipped solo** across web, iOS, and Android
 - 🤖 I ship **AI/LLM features to production** (Anthropic API) and build with AI-assisted workflows daily
 - 🎓 **Master of Information Technology** graduate (Outstanding Capstone Project) · Licensed Professional Teacher (LPT)
 - 📍 Manila, Philippines
@@ -65,10 +65,37 @@ An offline reviewer for the Philippine **Civil Service Exam (CSE-PPT)**, Profess
 </tr>
 </table>
 
+### 🎮 New: Pangulo: What If You Are The President of The Philippines
+
+<table>
+<tr>
+<td width="140" align="center" valign="top">
+<a href="https://www.pangulogame.com"><img src="https://www.pangulogame.com/assets/icon-256.png" width="110" alt="Pangulo app icon" /></a>
+</td>
+<td valign="top">
+
+A story-driven history game where **you** are the President of the Philippines. Face real crises from **1872 to 2040**, make the hard calls, and see how the nation, your cabinet and the people react. Built to teach Philippine history to first-timers, students and anyone curious.
+
+- **27 scenarios across 7 eras**, from the Propaganda Movement and the First Republic to Martial Law, EDSA, Yolanda, the pandemic and a fictional near future
+- Branching choice cards, hands-on scenes (press conferences, budget splits, aid queues) and meters that show who each decision helps or hurts
+- Era briefings, a glossary and source notes linked to official **.gov.ph** records, so every play doubles as a history lesson
+- Full **Filipino and English**, voiced characters, original 3D-toy art style
+- No ads · 5 free scenarios, scenario packs as one-time purchases
+- Built with **Flutter · Dart**, RevenueCat payments, voice packs served from Cloudflare R2, CI/CD on GitHub Actions for iOS and Android
+
+[![App Store](https://img.shields.io/badge/App_Store-download-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/ph/app/id6846877227)
+![Google Play](https://img.shields.io/badge/Google_Play-coming_soon-34A853?style=flat-square&logo=googleplay&logoColor=white)
+[![Website](https://img.shields.io/badge/pangulogame.com-visit-00B765?style=flat-square&logo=googlechrome&logoColor=white)](https://www.pangulogame.com)
+
+</td>
+</tr>
+</table>
+
 ### 🌐 Live products I built & run
 
 | Product | What it is | Platform |
 |---|---|---|
+| **[Pangulo](https://www.pangulogame.com)** | History strategy game — lead the Philippines through 27 real crises from 1872 to 2040, in Filipino and English | iOS · Android (soon) |
 | **[Pasado: CSE Reviewer 2027](https://pasadocse.com)** | Civil Service Exam reviewer — bilingual question bank, timed mock exams, study notes, offline first | iOS · Android |
 | **[bits.com.ph](https://bits.com.ph)** | My studio's platform — secure inquiry pipeline, AI assistant with guardrails, quotation configurator | Web (Next.js 14 · TS) |
 | **[alloff.ph](https://alloff.ph)** | Fully custom e-commerce for a retail brand — inventory, orders & reporting automation | Web (Python) |
