@@ -65,6 +65,32 @@ An offline reviewer for the Philippine **Civil Service Exam (CSE-PPT)**, Profess
 </tr>
 </table>
 
+### 📚 Featured: Pinoy Reviewer Hub — LET Reviewer
+
+<table>
+<tr>
+<td width="140" align="center" valign="top">
+<a href="https://pinoyreviewerhub.com"><img src="https://pinoyreviewerhub.com/images/app_logo.png" width="110" alt="Pinoy Reviewer Hub app icon" /></a>
+</td>
+<td valign="top">
+
+A reviewer app and website for the **Licensure Examination for Teachers (LET)**, built to help future LPTs pass the board exam. Live on the App Store, Google Play and the web, with one account across all three.
+
+- **Free practice tests** for **Gen Ed, Prof Ed and all 12 majorships**, with an explanation for every item
+- Question packs that drop on a schedule, plus **timed mock exams (pre-boards)** with passing probability, streaks and a monthly leaderboard
+- **Tutor** that answers only from our own question packs, with citations, plus notes and saved items
+- **LET Kwento**, short story videos that make board-exam topics easy to remember, and **Our LPTs**, a page for real passers who reviewed with the app
+- Free plan with no card needed · Premium subscription unlocks Prof Ed, the majorship series and every explanation
+- Built with **Flutter · Dart** and **Firebase** (Firestore, Auth, Cloud Functions, Remote Config), RevenueCat payments, and a **Next.js** web app at pinoyreviewerhub.com
+
+[![App Store](https://img.shields.io/badge/App_Store-download-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/ph/app/id6774655489)
+[![Google Play](https://img.shields.io/badge/Google_Play-download-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.bacolod.pinoyreviewerhub)
+[![Website](https://img.shields.io/badge/pinoyreviewerhub.com-visit-00B765?style=flat-square&logo=googlechrome&logoColor=white)](https://pinoyreviewerhub.com)
+
+</td>
+</tr>
+</table>
+
 ### 🎮 New: Pangulo: What If You Are The President of The Philippines
 
 <table>
@@ -97,6 +123,7 @@ A story-driven history game where **you** are the President of the Philippines. 
 |---|---|---|
 | **[Pangulo](https://www.pangulogame.com)** | History strategy game — lead the Philippines through 27 real crises from 1872 to 2040, in Filipino and English | iOS · Android (soon) |
 | **[Pasado: CSE Reviewer 2027](https://pasadocse.com)** | Civil Service Exam reviewer — bilingual question bank, timed mock exams, study notes, offline first | iOS · Android |
+| **[Pinoy Reviewer Hub](https://pinoyreviewerhub.com)** | LET reviewer for future teachers — free practice tests for Gen Ed, Prof Ed and 12 majorships, mock exams, explanations for every item | iOS · Android · Web |
 | **[bits.com.ph](https://bits.com.ph)** | My studio's platform — secure inquiry pipeline, AI assistant with guardrails, quotation configurator | Web (Next.js 14 · TS) |
 | **[alloff.ph](https://alloff.ph)** | Fully custom e-commerce for a retail brand — inventory, orders & reporting automation | Web (Python) |
 | **[Botika Near Me](https://botikanearme.com)** | Nationwide pharmacy finder — 7,888+ pharmacies, 8,500+ listed prices | Web |
