@@ -117,6 +117,32 @@ A story-driven history game where **you** are the President of the Philippines. 
 </tr>
 </table>
 
+### 📍 Featured: Kapilya Near Me
+
+<table>
+<tr>
+<td width="140" align="center" valign="top">
+<a href="https://www.kapilyanearme.com"><img src="https://www.kapilyanearme.com/icon.png" width="110" alt="Kapilya Near Me app icon" /></a>
+</td>
+<td valign="top">
+
+Find the nearest **kapilya** (house of worship) of the **Iglesia Ni Cristo** and its **worship service** schedules, anywhere in the world. One dataset powers six platforms: **iOS, Android, Wear OS, Apple Watch, the web and a Telegram bot**.
+
+- **8,800+ lokal worldwide** with full worship service and CWS schedules, refreshed from the official directory **twice a month**
+- Nearest lokal from your GPS, a live map, search by name, city or address, and filters by day, language and service time
+- **Smart locale assistant** that answers questions like *"next worship service in Anchorage"*, plus reminders, favorites, visited lokal and add to calendar
+- **5,600+ app downloads** (4,900+ on Google Play, 790+ on the App Store) and **2,700+ Telegram bot users**
+- Built with **Flutter · Dart** for phones, native **Kotlin** (Wear OS) and **SwiftUI** (Apple Watch), a **Next.js** web app and Telegram bot on **Vercel**, and a **Python** data pipeline on GitHub Actions
+
+[![App Store](https://img.shields.io/badge/App_Store-download-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/ph/app/kapilya-near-me/id6768433248)
+[![Google Play](https://img.shields.io/badge/Google_Play-download-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.bacolod.kapilyanearme)
+[![Website](https://img.shields.io/badge/kapilyanearme.com-visit-00B765?style=flat-square&logo=googlechrome&logoColor=white)](https://www.kapilyanearme.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@KapilyaNearMeBot-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/KapilyaNearMeBot)
+
+</td>
+</tr>
+</table>
+
 ### 🌐 Live products I built & run
 
 | Product | What it is | Platform |
@@ -127,7 +153,7 @@ A story-driven history game where **you** are the President of the Philippines. 
 | **[bits.com.ph](https://bits.com.ph)** | My studio's platform — secure inquiry pipeline, AI assistant with guardrails, quotation configurator | Web (Next.js 14 · TS) |
 | **[alloff.ph](https://alloff.ph)** | Fully custom e-commerce for a retail brand — inventory, orders & reporting automation | Web (Python) |
 | **[Botika Near Me](https://botikanearme.com)** | Nationwide pharmacy finder — 7,888+ pharmacies, 8,500+ listed prices | Web |
-| **[Kapilya Near Me](https://kapilyanearme.com)** | Worship locale finder for Iglesia Ni Cristo members — schedules, smart locale assistant & offline support · 1,000+ downloads | iOS · Android · Web |
+| **[Kapilya Near Me](https://www.kapilyanearme.com)** | Kapilya (house of worship) finder for Iglesia Ni Cristo members — 8,800+ lokal worldwide, worship service schedules, smart locale assistant, reminders & offline support · 5,600+ app downloads, 2,700+ Telegram users | iOS · Android · Wear OS · Apple Watch · Web · Telegram |
 | **[Sparkle](https://play.google.com/store/apps/details?id=com.bacolod.sparkle)** | AI-powered resume builder | Android |
 | **[Kaya: Budget & Ipon Tracker](https://apps.apple.com/ph/app/kaya-budget-ipon-tracker/id6787639857)** | Personal finance tracker | iOS |
 
